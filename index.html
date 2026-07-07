@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ミニUFOキャッチャー</title>
+    <link rel="stylesheet" href="styles.css?v=5" />
+  </head>
+  <body>
+    <main class="machine" aria-labelledby="app-title">
+      <section class="scoreboard" aria-label="ゲーム情報">
+        <div>
+          <p class="eyebrow">Mini Crane Game</p>
+          <h1 id="app-title">ミニUFOキャッチャー</h1>
+        </div>
+        <div class="meters">
+          <div class="meter">
+            <span>スコア</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="meter">
+            <span>残り</span>
+            <strong id="plays">10</strong>
+          </div>
+          <div class="meter">
+            <span>最高</span>
+            <strong id="best">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="cabinet" aria-label="UFOキャッチャー">
+        <div class="glass">
+          <div class="rail"></div>
+          <div class="crane" id="crane">
+            <div class="hanger"></div>
+            <div class="claw">
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="message" id="message">ねらいを決めて「つかむ」</div>
+          <div class="prize-zone" id="prize-zone"></div>
+          <div class="drop-chute" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="sensor-panel" aria-label="物理センサー">
+        <div class="sensor-header">
+          <div>
+            <p class="eyebrow">Physics Sensors</p>
+            <h2>センサー盤</h2>
+          </div>
+          <button class="sensor-button" type="button" id="sensor-button">傾きOFF</button>
+        </div>
+        <div class="sensor-grid">
+          <div class="sensor">
+            <span>X位置</span>
+            <strong id="sensor-x">0.0 cm</strong>
+            <i id="bar-x"></i>
+          </div>
+          <div class="sensor">
+            <span>高さ</span>
+            <strong id="sensor-height">0 cm</strong>
+            <i id="bar-height"></i>
+          </div>
+          <div class="sensor">
+            <span>横揺れ</span>
+            <strong id="sensor-sway">0.0°</strong>
+            <i id="bar-sway"></i>
+          </div>
+          <div class="sensor">
+            <span>荷重</span>
+            <strong id="sensor-load">0%</strong>
+            <i id="bar-load"></i>
+          </div>
+          <div class="sensor">
+            <span>グリップ</span>
+            <strong id="sensor-grip">70%</strong>
+            <i id="bar-grip"></i>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="操作">
+        <button class="control-button" type="button" id="left-button" aria-label="左へ">←</button>
+        <button class="grab-button" type="button" id="grab-button">下降</button>
+        <button class="control-button" type="button" id="right-button" aria-label="右へ">→</button>
+        <button class="share-button" type="button" id="share-button">共有</button>
+        <button class="reset-button" type="button" id="reset-button">もう一回</button>
+      </section>
+    </main>
+
+    <script src="script.js?v=5"></script>
+  </body>
+</html>
